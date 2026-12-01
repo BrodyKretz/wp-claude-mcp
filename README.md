@@ -25,7 +25,7 @@ You need:
 
 - A self-hosted WordPress site running **WordPress 6.9 or newer** on **PHP 7.4 or newer**, served over **HTTPS**. You can see your WordPress version under **Dashboard → Updates**.
 - An **administrator** login, so you can install plugins.
-- An AI app that can run a local MCP server, such as **Claude Code**, **Claude Desktop** or **Cursor**.
+- An AI app that can run a local MCP server, such as **Claude Code**, **Claude Desktop** or **Cursor**, signed in to **your own account**. The app bills AI usage to whatever account it's signed in to: your own Claude plan, or your own API key in apps that accept one. This plugin never uses or stores an AI key, so if someone else set it up for you, your usage is billed to you, not to them.
 - **Node.js 22 or newer** on the computer that runs your AI app. Check with `node --version`, and install the LTS version from [nodejs.org](https://nodejs.org) if it's missing or older.
 
 This won't work with:

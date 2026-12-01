@@ -31,6 +31,7 @@ STEP 1: CHECK THE REQUIREMENTS
 - WordPress 6.9 or newer, on PHP 7.4 or newer (WordPress 7.0 and newer already require that PHP). I can see the WordPress version under Dashboard → Updates.
 - The site loads over https://.
 - Node.js 22 or newer on the computer that runs my AI app. Have me run `node --version` (or run it yourself if you can). If it's missing or older, have me install the LTS version from nodejs.org, then restart my AI app.
+- My AI app must be signed in to my own account (my own Claude plan, or my own API key in apps that accept one). The plugin never uses or stores an AI key, so my AI usage is billed to me, not to whoever set this up for me.
 - My AI app must be able to run a local MCP server (a command-based server). Claude Code, Claude Desktop and Cursor can. Claude in a web browser or a phone app can't run the local connector this setup uses, and normally can't sign in with a WordPress application password. If that's what I'm using, stop and tell me.
 
 STEP 2: INSTALL THE MCP ADAPTER PLUGIN
